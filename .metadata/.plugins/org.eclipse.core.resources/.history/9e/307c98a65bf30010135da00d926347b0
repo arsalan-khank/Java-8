@@ -1,0 +1,13 @@
+package com.lambdaexpression;
+
+public interface Employee {
+	String name();
+
+}
+class main{
+	public static void main(String[] args) {
+	Employee emp=()->{
+		
+	};
+}
+}

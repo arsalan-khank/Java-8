@@ -1,0 +1,15 @@
+package com.thread;
+
+public class Main {
+	public static void main(String[] args) {
+		Runnable run=()-> {
+			
+		
+		};
+			
+
+
+		Thread thread = new Thread(myclass);
+	}
+
+}

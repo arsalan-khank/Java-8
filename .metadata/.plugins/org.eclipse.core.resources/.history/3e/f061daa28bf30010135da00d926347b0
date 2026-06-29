@@ -1,0 +1,15 @@
+package com.predicate;
+
+import java.util.Arrays;
+import java.util.List;
+import java.util.function.Predicate;
+
+public class Main {
+	public static void main(String[] args) {
+	Predicate<Integer> even=x-> x%2==0;
+	List<Integer> l=Arrays.asList(1,2,3,4);
+	for(Integer i:l) {
+		if(even.test(i));
+	}
+	}
+}

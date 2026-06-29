@@ -1,0 +1,9 @@
+package com.thread;
+
+public class Main {
+	public static void main(String[] args) {
+		Myclass myclass = new Myclass();
+		Thread thread = new Thread(myclass);
+	}
+
+}

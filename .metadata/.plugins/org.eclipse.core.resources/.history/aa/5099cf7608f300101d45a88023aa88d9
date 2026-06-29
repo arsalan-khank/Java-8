@@ -1,0 +1,13 @@
+package com.lambdaexpression;
+
+public class Lambda implements Employee {
+	
+	@Override
+	public String show() {
+		return "hy";
+	}
+	public static void main(String[] args) {
+		Lambda lm=new Lambda();
+		lm.show();
+	}
+}

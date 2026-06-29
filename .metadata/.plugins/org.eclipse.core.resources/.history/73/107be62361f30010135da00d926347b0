@@ -1,0 +1,15 @@
+package com.lambdaexpression;
+
+public interface Employee {
+	String name();
+
+}
+class Project implements Employee{
+
+	@Override
+	public String name() {
+		
+		return "arsalan";
+	}
+	
+}

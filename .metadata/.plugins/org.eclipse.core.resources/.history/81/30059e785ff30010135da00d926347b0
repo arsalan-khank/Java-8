@@ -1,0 +1,10 @@
+package com.lambdaexpression;
+
+public class Main  {
+
+	public String name() {
+		
+		return "hyy";
+	}
+
+}

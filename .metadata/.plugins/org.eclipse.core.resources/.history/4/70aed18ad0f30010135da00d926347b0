@@ -1,0 +1,11 @@
+package com.operator;
+
+import java.util.function.UnaryOperator;
+
+public class Unary {
+	public static void main(String[] args) {
+		UnaryOperator<String> un=str-> str.toUpperCase();
+		System.out.println(un.apply("hello"));
+	}
+
+}

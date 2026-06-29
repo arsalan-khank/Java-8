@@ -1,0 +1,11 @@
+package com.lambdaexpression;
+
+public class Main implements Employee {
+
+	@Override
+	public String name() {
+		
+		return "hyy";
+	}
+
+}

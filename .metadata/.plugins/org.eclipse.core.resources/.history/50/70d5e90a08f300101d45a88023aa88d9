@@ -1,0 +1,7 @@
+package com.lambdaexpression;
+
+public class Lambda implements Employee {
+	
+	@Override
+	public String show() {
+		return "hy";
